@@ -1,0 +1,221 @@
+{
+  "tool": "lateral-movement-detection-coverage-auditor",
+  "version": "1.0.0",
+  "title": "Lateral Movement Detection Coverage Auditor",
+  "organization": "Example Organization",
+  "score": 0.0,
+  "grade": "F",
+  "verdict": "CRITICAL",
+  "item_count": 3,
+  "details": [
+    {
+      "id": "detection-program-1",
+      "score": 0.0,
+      "label": "critical"
+    },
+    {
+      "id": "detection-program-2",
+      "score": 0.0,
+      "label": "high"
+    },
+    {
+      "id": "detection-program-3",
+      "score": 0.0,
+      "label": "medium"
+    }
+  ],
+  "findings": [
+    {
+      "severity": "critical",
+      "subject": "detection-program-1",
+      "id": "admin_share_monitoring",
+      "title": "Admin-share access not monitored",
+      "detail": "PsExec-style movement rides ADMIN$ and C$.",
+      "fix": "Alert on workstation-to-workstation admin-share writes."
+    },
+    {
+      "severity": "critical",
+      "subject": "detection-program-1",
+      "id": "remote_service_creation_alerts",
+      "title": "Remote service creation not alerted",
+      "detail": "New services on remote hosts are classic movement.",
+      "fix": "Alert on remote service and scheduled-task creation."
+    },
+    {
+      "severity": "critical",
+      "subject": "detection-program-2",
+      "id": "admin_share_monitoring",
+      "title": "Admin-share access not monitored",
+      "detail": "PsExec-style movement rides ADMIN$ and C$.",
+      "fix": "Alert on workstation-to-workstation admin-share writes."
+    },
+    {
+      "severity": "critical",
+      "subject": "detection-program-2",
+      "id": "remote_service_creation_alerts",
+      "title": "Remote service creation not alerted",
+      "detail": "New services on remote hosts are classic movement.",
+      "fix": "Alert on remote service and scheduled-task creation."
+    },
+    {
+      "severity": "critical",
+      "subject": "detection-program-3",
+      "id": "admin_share_monitoring",
+      "title": "Admin-share access not monitored",
+      "detail": "PsExec-style movement rides ADMIN$ and C$.",
+      "fix": "Alert on workstation-to-workstation admin-share writes."
+    },
+    {
+      "severity": "critical",
+      "subject": "detection-program-3",
+      "id": "remote_service_creation_alerts",
+      "title": "Remote service creation not alerted",
+      "detail": "New services on remote hosts are classic movement.",
+      "fix": "Alert on remote service and scheduled-task creation."
+    },
+    {
+      "severity": "high",
+      "subject": "detection-program-1",
+      "id": "pass_the_hash_indicators",
+      "title": "Pass-the-hash indicators not detected",
+      "detail": "NTLM relay and hash reuse hide in normal auth noise.",
+      "fix": "Detect anomalous NTLM patterns and relay signatures."
+    },
+    {
+      "severity": "high",
+      "subject": "detection-program-1",
+      "id": "rdp_anomaly_detection",
+      "title": "RDP anomalies not detected",
+      "detail": "Odd-hour RDP from odd hosts precedes ransomware.",
+      "fix": "Baseline RDP sources, hours and destinations."
+    },
+    {
+      "severity": "high",
+      "subject": "detection-program-1",
+      "id": "tiering_violation_alerts",
+      "title": "Tiering violations not alerted",
+      "detail": "Domain admins logging into workstations hand over hashes.",
+      "fix": "Alert on privileged logons to lower tiers."
+    },
+    {
+      "severity": "high",
+      "subject": "detection-program-2",
+      "id": "pass_the_hash_indicators",
+      "title": "Pass-the-hash indicators not detected",
+      "detail": "NTLM relay and hash reuse hide in normal auth noise.",
+      "fix": "Detect anomalous NTLM patterns and relay signatures."
+    },
+    {
+      "severity": "high",
+      "subject": "detection-program-2",
+      "id": "rdp_anomaly_detection",
+      "title": "RDP anomalies not detected",
+      "detail": "Odd-hour RDP from odd hosts precedes ransomware.",
+      "fix": "Baseline RDP sources, hours and destinations."
+    },
+    {
+      "severity": "high",
+      "subject": "detection-program-2",
+      "id": "tiering_violation_alerts",
+      "title": "Tiering violations not alerted",
+      "detail": "Domain admins logging into workstations hand over hashes.",
+      "fix": "Alert on privileged logons to lower tiers."
+    },
+    {
+      "severity": "high",
+      "subject": "detection-program-3",
+      "id": "pass_the_hash_indicators",
+      "title": "Pass-the-hash indicators not detected",
+      "detail": "NTLM relay and hash reuse hide in normal auth noise.",
+      "fix": "Detect anomalous NTLM patterns and relay signatures."
+    },
+    {
+      "severity": "high",
+      "subject": "detection-program-3",
+      "id": "rdp_anomaly_detection",
+      "title": "RDP anomalies not detected",
+      "detail": "Odd-hour RDP from odd hosts precedes ransomware.",
+      "fix": "Baseline RDP sources, hours and destinations."
+    },
+    {
+      "severity": "high",
+      "subject": "detection-program-3",
+      "id": "tiering_violation_alerts",
+      "title": "Tiering violations not alerted",
+      "detail": "Domain admins logging into workstations hand over hashes.",
+      "fix": "Alert on privileged logons to lower tiers."
+    },
+    {
+      "severity": "medium",
+      "subject": "detection-program-1",
+      "id": "east_west_traffic_baselined",
+      "title": "East-west traffic not baselined",
+      "detail": "Unbaselined internal traffic hides movement in volume.",
+      "fix": "Baseline internal flows and alert on new paths."
+    },
+    {
+      "severity": "medium",
+      "subject": "detection-program-1",
+      "id": "wmi_psexec_tooling_signals",
+      "title": "Remote execution tooling not signalled",
+      "detail": "WMI and PsExec patterns deserve named detections.",
+      "fix": "Detect WMI process creation and PsExec service names."
+    },
+    {
+      "severity": "medium",
+      "subject": "detection-program-2",
+      "id": "east_west_traffic_baselined",
+      "title": "East-west traffic not baselined",
+      "detail": "Unbaselined internal traffic hides movement in volume.",
+      "fix": "Baseline internal flows and alert on new paths."
+    },
+    {
+      "severity": "medium",
+      "subject": "detection-program-2",
+      "id": "wmi_psexec_tooling_signals",
+      "title": "Remote execution tooling not signalled",
+      "detail": "WMI and PsExec patterns deserve named detections.",
+      "fix": "Detect WMI process creation and PsExec service names."
+    },
+    {
+      "severity": "medium",
+      "subject": "detection-program-3",
+      "id": "east_west_traffic_baselined",
+      "title": "East-west traffic not baselined",
+      "detail": "Unbaselined internal traffic hides movement in volume.",
+      "fix": "Baseline internal flows and alert on new paths."
+    },
+    {
+      "severity": "medium",
+      "subject": "detection-program-3",
+      "id": "wmi_psexec_tooling_signals",
+      "title": "Remote execution tooling not signalled",
+      "detail": "WMI and PsExec patterns deserve named detections.",
+      "fix": "Detect WMI process creation and PsExec service names."
+    },
+    {
+      "severity": "low",
+      "subject": "detection-program-1",
+      "id": "purple_team_validated",
+      "title": "Coverage not purple-team validated",
+      "detail": "Untested detections are assumptions, not coverage.",
+      "fix": "Validate each detection with controlled movement tests."
+    },
+    {
+      "severity": "low",
+      "subject": "detection-program-2",
+      "id": "purple_team_validated",
+      "title": "Coverage not purple-team validated",
+      "detail": "Untested detections are assumptions, not coverage.",
+      "fix": "Validate each detection with controlled movement tests."
+    },
+    {
+      "severity": "low",
+      "subject": "detection-program-3",
+      "id": "purple_team_validated",
+      "title": "Coverage not purple-team validated",
+      "detail": "Untested detections are assumptions, not coverage.",
+      "fix": "Validate each detection with controlled movement tests."
+    }
+  ]
+}

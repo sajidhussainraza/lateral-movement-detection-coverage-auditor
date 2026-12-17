@@ -1,0 +1,50 @@
+Lateral Movement Detection Coverage Auditor
+===========================================
+Organization: Example Organization
+Score: 47.7/100  Grade: D  Verdict: UNGUARDED
+Items assessed: 3  Findings: 12
+
+Item scores:
+  - detection-program-1: 44.0/100 (critical)
+  - detection-program-2: 56.0/100 (high)
+  - detection-program-3: 44.0/100 (medium)
+
+Findings (most severe first):
+[CRITICAL] detection-program-1: Admin-share access not monitored
+  PsExec-style movement rides ADMIN$ and C$.
+  Fix: Alert on workstation-to-workstation admin-share writes.
+[CRITICAL] detection-program-2: Remote service creation not alerted
+  New services on remote hosts are classic movement.
+  Fix: Alert on remote service and scheduled-task creation.
+[CRITICAL] detection-program-3: Admin-share access not monitored
+  PsExec-style movement rides ADMIN$ and C$.
+  Fix: Alert on workstation-to-workstation admin-share writes.
+[HIGH] detection-program-1: Pass-the-hash indicators not detected
+  NTLM relay and hash reuse hide in normal auth noise.
+  Fix: Detect anomalous NTLM patterns and relay signatures.
+[HIGH] detection-program-1: Tiering violations not alerted
+  Domain admins logging into workstations hand over hashes.
+  Fix: Alert on privileged logons to lower tiers.
+[HIGH] detection-program-2: RDP anomalies not detected
+  Odd-hour RDP from odd hosts precedes ransomware.
+  Fix: Baseline RDP sources, hours and destinations.
+[HIGH] detection-program-3: Pass-the-hash indicators not detected
+  NTLM relay and hash reuse hide in normal auth noise.
+  Fix: Detect anomalous NTLM patterns and relay signatures.
+[HIGH] detection-program-3: Tiering violations not alerted
+  Domain admins logging into workstations hand over hashes.
+  Fix: Alert on privileged logons to lower tiers.
+[MEDIUM] detection-program-1: East-west traffic not baselined
+  Unbaselined internal traffic hides movement in volume.
+  Fix: Baseline internal flows and alert on new paths.
+[MEDIUM] detection-program-2: Remote execution tooling not signalled
+  WMI and PsExec patterns deserve named detections.
+  Fix: Detect WMI process creation and PsExec service names.
+[MEDIUM] detection-program-3: East-west traffic not baselined
+  Unbaselined internal traffic hides movement in volume.
+  Fix: Baseline internal flows and alert on new paths.
+[LOW] detection-program-2: Coverage not purple-team validated
+  Untested detections are assumptions, not coverage.
+  Fix: Validate each detection with controlled movement tests.
+
+Note: declared-data audit only. Verify declarations against the live system before acting.

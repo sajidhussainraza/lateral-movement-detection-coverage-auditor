@@ -1,0 +1,41 @@
+{
+  "organization": "Example Organization",
+  "detection_programs": [
+    {
+      "id": "detection-program-1",
+      "criticality": "critical",
+      "admin_share_monitoring": false,
+      "remote_service_creation_alerts": false,
+      "pass_the_hash_indicators": false,
+      "rdp_anomaly_detection": false,
+      "tiering_violation_alerts": false,
+      "wmi_psexec_tooling_signals": false,
+      "east_west_traffic_baselined": false,
+      "purple_team_validated": false
+    },
+    {
+      "id": "detection-program-2",
+      "criticality": "high",
+      "admin_share_monitoring": false,
+      "remote_service_creation_alerts": false,
+      "pass_the_hash_indicators": false,
+      "rdp_anomaly_detection": false,
+      "tiering_violation_alerts": false,
+      "wmi_psexec_tooling_signals": false,
+      "east_west_traffic_baselined": false,
+      "purple_team_validated": false
+    },
+    {
+      "id": "detection-program-3",
+      "criticality": "medium",
+      "admin_share_monitoring": false,
+      "remote_service_creation_alerts": false,
+      "pass_the_hash_indicators": false,
+      "rdp_anomaly_detection": false,
+      "tiering_violation_alerts": false,
+      "wmi_psexec_tooling_signals": false,
+      "east_west_traffic_baselined": false,
+      "purple_team_validated": false
+    }
+  ]
+}

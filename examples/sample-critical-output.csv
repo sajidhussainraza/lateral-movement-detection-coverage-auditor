@@ -1,0 +1,25 @@
+severity,subject,finding_id,title,detail,fix,score,grade,verdict
+critical,detection-program-1,admin_share_monitoring,Admin-share access not monitored,PsExec-style movement rides ADMIN$ and C$.,Alert on workstation-to-workstation admin-share writes.,0.0,F,CRITICAL
+critical,detection-program-1,remote_service_creation_alerts,Remote service creation not alerted,New services on remote hosts are classic movement.,Alert on remote service and scheduled-task creation.,0.0,F,CRITICAL
+critical,detection-program-2,admin_share_monitoring,Admin-share access not monitored,PsExec-style movement rides ADMIN$ and C$.,Alert on workstation-to-workstation admin-share writes.,0.0,F,CRITICAL
+critical,detection-program-2,remote_service_creation_alerts,Remote service creation not alerted,New services on remote hosts are classic movement.,Alert on remote service and scheduled-task creation.,0.0,F,CRITICAL
+critical,detection-program-3,admin_share_monitoring,Admin-share access not monitored,PsExec-style movement rides ADMIN$ and C$.,Alert on workstation-to-workstation admin-share writes.,0.0,F,CRITICAL
+critical,detection-program-3,remote_service_creation_alerts,Remote service creation not alerted,New services on remote hosts are classic movement.,Alert on remote service and scheduled-task creation.,0.0,F,CRITICAL
+high,detection-program-1,pass_the_hash_indicators,Pass-the-hash indicators not detected,NTLM relay and hash reuse hide in normal auth noise.,Detect anomalous NTLM patterns and relay signatures.,0.0,F,CRITICAL
+high,detection-program-1,rdp_anomaly_detection,RDP anomalies not detected,Odd-hour RDP from odd hosts precedes ransomware.,"Baseline RDP sources, hours and destinations.",0.0,F,CRITICAL
+high,detection-program-1,tiering_violation_alerts,Tiering violations not alerted,Domain admins logging into workstations hand over hashes.,Alert on privileged logons to lower tiers.,0.0,F,CRITICAL
+high,detection-program-2,pass_the_hash_indicators,Pass-the-hash indicators not detected,NTLM relay and hash reuse hide in normal auth noise.,Detect anomalous NTLM patterns and relay signatures.,0.0,F,CRITICAL
+high,detection-program-2,rdp_anomaly_detection,RDP anomalies not detected,Odd-hour RDP from odd hosts precedes ransomware.,"Baseline RDP sources, hours and destinations.",0.0,F,CRITICAL
+high,detection-program-2,tiering_violation_alerts,Tiering violations not alerted,Domain admins logging into workstations hand over hashes.,Alert on privileged logons to lower tiers.,0.0,F,CRITICAL
+high,detection-program-3,pass_the_hash_indicators,Pass-the-hash indicators not detected,NTLM relay and hash reuse hide in normal auth noise.,Detect anomalous NTLM patterns and relay signatures.,0.0,F,CRITICAL
+high,detection-program-3,rdp_anomaly_detection,RDP anomalies not detected,Odd-hour RDP from odd hosts precedes ransomware.,"Baseline RDP sources, hours and destinations.",0.0,F,CRITICAL
+high,detection-program-3,tiering_violation_alerts,Tiering violations not alerted,Domain admins logging into workstations hand over hashes.,Alert on privileged logons to lower tiers.,0.0,F,CRITICAL
+medium,detection-program-1,east_west_traffic_baselined,East-west traffic not baselined,Unbaselined internal traffic hides movement in volume.,Baseline internal flows and alert on new paths.,0.0,F,CRITICAL
+medium,detection-program-1,wmi_psexec_tooling_signals,Remote execution tooling not signalled,WMI and PsExec patterns deserve named detections.,Detect WMI process creation and PsExec service names.,0.0,F,CRITICAL
+medium,detection-program-2,east_west_traffic_baselined,East-west traffic not baselined,Unbaselined internal traffic hides movement in volume.,Baseline internal flows and alert on new paths.,0.0,F,CRITICAL
+medium,detection-program-2,wmi_psexec_tooling_signals,Remote execution tooling not signalled,WMI and PsExec patterns deserve named detections.,Detect WMI process creation and PsExec service names.,0.0,F,CRITICAL
+medium,detection-program-3,east_west_traffic_baselined,East-west traffic not baselined,Unbaselined internal traffic hides movement in volume.,Baseline internal flows and alert on new paths.,0.0,F,CRITICAL
+medium,detection-program-3,wmi_psexec_tooling_signals,Remote execution tooling not signalled,WMI and PsExec patterns deserve named detections.,Detect WMI process creation and PsExec service names.,0.0,F,CRITICAL
+low,detection-program-1,purple_team_validated,Coverage not purple-team validated,"Untested detections are assumptions, not coverage.",Validate each detection with controlled movement tests.,0.0,F,CRITICAL
+low,detection-program-2,purple_team_validated,Coverage not purple-team validated,"Untested detections are assumptions, not coverage.",Validate each detection with controlled movement tests.,0.0,F,CRITICAL
+low,detection-program-3,purple_team_validated,Coverage not purple-team validated,"Untested detections are assumptions, not coverage.",Validate each detection with controlled movement tests.,0.0,F,CRITICAL
